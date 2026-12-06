@@ -186,6 +186,7 @@ LK.paint = (function () {
     c.fillStyle = accent ? '#f2b33d' : 'rgba(14,24,38,0.92)';
     c.fill();
     c.shadowBlur = 0;
+    c.shadowOffsetY = 0;
     c.strokeStyle = accent ? '#fff3d6' : '#f2b33d';
     c.lineWidth = 2;
     c.stroke();

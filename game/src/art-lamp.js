@@ -190,9 +190,9 @@ function lensAssembly(c, t, lit) {
     glass.addColorStop(0.5, '#cfe6f2');
     glass.addColorStop(1, '#5d8698');
   } else {
-    glass.addColorStop(0, '#4c4a42');
-    glass.addColorStop(0.5, '#6e6a5c');
-    glass.addColorStop(1, '#3c3a34');
+    glass.addColorStop(0, '#6e6a5c');
+    glass.addColorStop(0.5, '#8d8878');
+    glass.addColorStop(1, '#57544a');
   }
   c.fillStyle = glass;
   c.beginPath();
@@ -226,12 +226,12 @@ function lensAssembly(c, t, lit) {
   if (!clean && !lit) {
     // Soot smudges: the storm blew smoke back through the vent.
     var rand = P.rng(71);
-    for (var s = 0; s < 26; s++) {
+    for (var s = 0; s < 30; s++) {
       var sx = cx - lw + 18 + rand() * (lw * 2 - 36);
       var sy = ly - lh + 30 + rand() * (lh * 2 - 60);
-      c.fillStyle = 'rgba(18,16,12,' + (0.25 + rand() * 0.4) + ')';
+      c.fillStyle = 'rgba(24,20,14,' + (0.13 + rand() * 0.22) + ')';
       c.beginPath();
-      c.ellipse(sx, sy, 16 + rand() * 34, 10 + rand() * 20, rand(), 0, Math.PI * 2);
+      c.ellipse(sx, sy, 12 + rand() * 26, 8 + rand() * 15, rand(), 0, Math.PI * 2);
       c.fill();
     }
   }
@@ -614,8 +614,8 @@ LK.art.ending = function (c, t, elapsed) {
   c.restore();
 
   // The ship, turning away from the rocks, lights bright.
-  shipLights(c, 950 + Math.sin(elapsed / 3000) * 16, 452, 1.25, t);
-  P.glow(c, 950, 440, 200, 'rgba(255,230,170,0.7)', 0.35);
+  shipLights(c, 1108 + Math.sin(elapsed / 3000) * 12, 486, 1.15, t);
+  P.glow(c, 1108, 474, 180, 'rgba(255,230,170,0.7)', 0.35);
 
   // Rain easing off as the storm passes.
   P.rain(c, t, 60, 0.26);

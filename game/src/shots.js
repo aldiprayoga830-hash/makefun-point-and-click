@@ -15,10 +15,10 @@ LK.stageShot = function (name) {
     S.flags = { metBram: true, tookMatches: true, logInFire: true, fireLit: true, gotKey: true };
     S.inv = ['matches', 'brassKey'];
     S.tone = 'kind';
-    S.wren.x = S.wren.tx = 520;
-    S.wren.y = S.wren.ty = 556;
+    S.wren.x = S.wren.tx = 408;
+    S.wren.y = S.wren.ty = 580;
     S.wren.facing = 1;
-    S.shotLabels = ['fireplace', 'toolbox', 'door'];
+    S.shotLabels = ['fireplace', 'shelf', 'door'];
     S.dlg = {
       who: 'Bram',
       text: 'There\'s my brass key, lass. Toolbox by the shelf — take the wrench. The lamp wants oil, a clean lens, and her crank turning before midnight.',
@@ -29,7 +29,7 @@ LK.stageShot = function (name) {
     S.scene = 'yard';
     S.flags = { metBram: true, tookMatches: true, tookOilCan: true };
     S.inv = ['log', 'oilCan'];
-    S.wren.x = S.wren.tx = 618;
+    S.wren.x = S.wren.tx = 556;
     S.wren.y = S.wren.ty = 560;
     S.wren.facing = 1;
     S.wren.moving = true;
@@ -43,7 +43,7 @@ LK.stageShot = function (name) {
     S.scene = 'lamp';
     S.flags = { metBram: true, fireLit: true, gotKey: true, toolboxOpen: true, tookWrench: true, tookRag: true, tapFixed: true, filledCan: true };
     S.inv = ['wrench', 'rag', 'oilFull'];
-    S.wren.x = S.wren.tx = 470;
+    S.wren.x = S.wren.tx = 548;
     S.wren.y = S.wren.ty = 566;
     S.wren.facing = 1;
     S.shotLabels = ['lens', 'reservoir', 'crankSocket'];

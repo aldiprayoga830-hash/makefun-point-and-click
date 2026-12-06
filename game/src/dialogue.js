@@ -110,8 +110,8 @@ LK.drawDialogue = function (c, t) {
   var d = LK.S.dlg;
   if (!d) return;
   var P = LK.paint;
-  var boxY = d.choices ? 600 - 12 - (124 + d.choices.length * 40) : 452;
-  var boxH = d.choices ? 124 + d.choices.length * 40 : 132;
+  var boxY = d.choices ? 600 - 12 - (124 + d.choices.length * 40) : 468;
+  var boxH = d.choices ? 124 + d.choices.length * 40 : 124;
 
   c.save();
   c.shadowColor = 'rgba(0,0,0,0.6)';
@@ -121,6 +121,7 @@ LK.drawDialogue = function (c, t) {
   c.fillStyle = 'rgba(13,22,36,0.94)';
   c.fill();
   c.shadowBlur = 0;
+  c.shadowOffsetY = 0;
   c.strokeStyle = '#f2b33d';
   c.lineWidth = 2.5;
   c.stroke();
@@ -187,6 +188,7 @@ LK.drawSay = function (c, t) {
   c.fillStyle = s.who === 'Wren' ? 'rgba(255,246,220,0.96)' : 'rgba(13,22,36,0.94)';
   c.fill();
   c.shadowBlur = 0;
+  c.shadowOffsetY = 0;
   c.strokeStyle = '#f2b33d';
   c.lineWidth = 2.5;
   c.stroke();

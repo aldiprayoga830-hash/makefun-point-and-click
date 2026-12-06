@@ -89,9 +89,9 @@
     c.shadowColor = 'rgba(0,0,0,0.8)';
     c.shadowBlur = 16;
     c.fillStyle = '#ffe9bd';
-    c.font = '700 74px Georgia, serif';
-    c.fillText('The Lampkeeper\'s', 700, 150);
-    c.fillText('Storm', 700, 232);
+    c.font = '700 60px Georgia, serif';
+    c.fillText('The Lampkeeper\'s', 664, 150);
+    c.fillText('Storm', 664, 224);
     c.shadowBlur = 8;
     c.fillStyle = '#dbe7f5';
     c.font = 'italic 26px Georgia, serif';
@@ -101,7 +101,7 @@
       'mail ship is due past the rocks at midnight.',
       'You are Wren, the apprentice. Relight her.',
     ];
-    lines.forEach(function (line, i) { c.fillText(line, 706, 292 + i * 36); });
+    lines.forEach(function (line, i) { c.fillText(line, 670, 292 + i * 36); });
     c.restore();
 
     LK.titleButtons().forEach(function (b) {
@@ -114,6 +114,7 @@
       c.fillStyle = hover ? '#f2b33d' : 'rgba(13,22,36,0.92)';
       c.fill();
       c.shadowBlur = 0;
+      c.shadowOffsetY = 0;
       c.strokeStyle = '#f2b33d';
       c.lineWidth = 2.5;
       c.stroke();
@@ -126,7 +127,7 @@
     c.fillStyle = 'rgba(219,231,245,0.75)';
     c.font = '19px Georgia, serif';
     c.textAlign = 'left';
-    c.fillText('Click to walk and use · Look / Talk verbs below · M mutes', 706, 656);
+    c.fillText('Click to walk and use · Look / Talk verbs below · M mutes', 670, 656);
   }
 
   function drawEnding(t) {
@@ -152,6 +153,7 @@
     c.fillStyle = 'rgba(13,22,36,0.88)';
     c.fill();
     c.shadowBlur = 0;
+    c.shadowOffsetY = 0;
     c.strokeStyle = '#f2b33d';
     c.lineWidth = 2.5;
     c.stroke();

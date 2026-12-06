@@ -28,7 +28,7 @@ LK.drawItemIcon = function (c, id, x, y) {
     c.fillStyle = '#f3e2c2';
     c.fillRect(-24, -8, 48, 18);
     c.fillStyle = '#7a241b';
-    c.font = '700 12px Georgia, serif';
+    c.font = '700 10px Georgia, serif';
     c.textAlign = 'center';
     c.fillText('MATCHES', 0, 5);
     c.strokeStyle = '#e8c98a'; c.lineWidth = 4; c.lineCap = 'round';
